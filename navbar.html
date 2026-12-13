@@ -1,10 +1,14 @@
-<nav>
+<nav aria-label="Main navigation">
+    <button class="mobile-menu-toggle" type="button" aria-label="Open site menu" aria-expanded="false" aria-controls="main-menu">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+        <span>Menu</span>
+    </button>
     <ul id="main-menu">
         <li><a href="index.html">Home</a></li>
         
         <!-- Topics Dropdown Menu -->
         <li id="dropdown">
-            <a href="#">Topics <i class="fas fa-caret-down" aria-hidden="true"></i></a>
+            <button class="topics-toggle" type="button" aria-expanded="false" aria-controls="dropdown-content">Topics <i class="fas fa-caret-down" aria-hidden="true"></i></button>
             <ul id="dropdown-content">
                 <li><a href="overview.html">Overview</a></li>
                 <li><a href="controversies.html">Controversies</a></li>

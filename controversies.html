@@ -2,26 +2,98 @@
     <html lang="en">
         <head>
             <meta charset="UTF-8">
-            <title>Controversies</title>
-            <!-- Link to the CSS file and icons -->
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Controversies of GitHub Copilot</title>
+            <!-- Links to the CSS file, icons, and font -->
             <link rel="stylesheet" href="style.css">
             <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+            <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=jet-brains-mono@400&display=swap">
+            <script src="script.js" defer></script>
         </head>
         <body>
+
             <!-- Navigation Bar -->
         <div id="navbar"></div>
-            <script>
-                fetch('navbar.html')
-                    .then(response => response.text())
-                    .then(data => document.getElementById('navbar').innerHTML = data);
-            </script>
             <!-- End of Navigation Bar -->
-            <div id="main-content">
-                <h1 class="main-content">Controversies</h1>
-                <p class="main-content">There are a ton of controversies surrounding GitHub Copilot, and whether it can hinder a developer's skills. Some people believe that it eventually will lead to AIs essentially building our websites for us, with web developers really putting forth almost no effort at all. However, others argue that it can help web developers complete mundane and repetitive tasks quicker, so that they can focus more on things that really need to be worked on and solved.</p>
+
+            <h1 class="main-content">Controversies</h1>
+            <p class="main-content">There are a ton of controversies surrounding GitHub Copilot, and whether it can hinder a developer's skills. Some people believe that it eventually will lead to AIs essentially building our websites for us, with web developers really putting forth almost no effort at all. Others argue that it can help web developers complete mundane and repetitive tasks quicker, so that they can focus more on things that really need to be worked on and solved. So why exactly do some people think one way and other people the other way? In order to answer that, we need to look at things like academic dishonesty, the history of AI and how it has been perceived in society, and why it is important to use AI in an ethical manner.</p>
+
+            <p class="main-content">Academic dishonesty is essentially the more professional term for cheating. It is something that has always been at least somewhat prevalent in academic settings, whether it's somewhere like grade school or even college. A lot of people think of academic dishonesty as something not too serious, and that's because a lot of people see it as something that's a means to an end; for example, a student might think that it's okay to cheat on a test in their history class because they "will never use history again for the rest of their lives". While that might be true, there is no way to know for sure, and it is not ethical for a student to cheat on any kind of assignment as they are plagiarizing someone else's work as well as compromising their own education.</p>
+            <p class="main-content">While there are ways for teachers and professors to prevent academic dishonesty, students are always attempting to either find or create ways to continue cheating. In the modern age, cheating is even more rampant. AI has become yet another way for students to cheat on assignments, but this can sometimes be detected by professors as there are now programs that detect AI usage in assignments (although it isn't always accurate and might actually falsely flag a student's assignment even if they didn't use AI).</p>
+            <p class="main-content">The tables below show how students are using ChatGPT to complete assignments, and whether they believe it constitutes cheating. This data comes from the Intelligent article listed in the <a href="resources.html">Resources</a> section.</p>
+
+            <table class="main-content">
+                <caption>"How often do you use ChatGPT to help complete written assignments?"</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Rarely</th>
+                        <th scope="col">25% of the time</th>
+                        <th scope="col">50% of the time</th>
+                        <th scope="col">75% of the time</th>
+                        <th scope="col">Almost all the time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>5.42%</td>
+                        <td>36.27%</td>
+                        <td>34.92%</td>
+                        <td>20.34%</td>
+                        <td>3.05%</td>
+                    </tr>
+                </tbody>
+            </table>
+            <table class="main-content cheating-perception-table">
+                <caption>"Do you consider using ChatGPT on written assignments cheating?"</caption>
+                <thead>
+                    <tr>
+                        <th scope="col"></th>
+                        <th scope="col" class="user-group-column">ChatGPT Users</th>
+                        <th scope="col" class="user-group-column">Non-ChatGPT Users</th>
+                        <th scope="col" class="total-column">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Definitely cheating</th>
+                        <td class="user-group-column">29.49%</td>
+                        <td class="user-group-column">35.93%</td>
+                        <td class="total-column">31.82%</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Somewhat cheating</th>
+                        <td class="user-group-column">45.75%</td>
+                        <td class="user-group-column">52.1%</td>
+                        <td class="total-column">48.05%</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Not cheating</th>
+                        <td class="user-group-column">24.75%</td>
+                        <td class="user-group-column">11.98%</td>
+                        <td class="total-column">20.13%</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="special-content">AI itself has always been controversial, even before the actual advent of <a href="https://en.wikipedia.org/wiki/Generative_AI" target="_blank">generative AI</a> as we know it today; a great example of this is the movie <a href="https://en.wikipedia.org/wiki/The_Terminator" target="_blank">The Terminator</a>, which released more than 40 years ago. There have always been those who believe that artificial intelligence will eventually result in the end of humanity, and it has almost been woven into the thread of human culture as we know it today. While it has certainly not spelled the death of us (at least not yet), AI has begun to take over much of human life, including app and website development, artistic endeavors, and even things like companionship itself.</p>
+
+            <div class="main-content image-caption-group">
+                <img src="https://m.media-amazon.com/images/M/MV5BNmIxYWQxN2EtMDRmNi00NTUxLTgyNjYtNWU5MGJmMGFmOWQwXkEyXkFqcGc@._V1_.jpg" alt="A screenshot of the movie The Terminator">
+                <p class="caption">A screenshot of the movie The Terminator</p>
             </div>
+
+            <p class="main-content">However, there are also those who are pro-AI and believe that it can be a force for good, as long as it is used in a responsible manner (such as using it to do responsible research or to help with studying). The problem is that there are many people today who use AI irresponsibly as well as those who rely on it way too much, which only helps to fuel anti-AI sentiments.</p>
+
+            <p class="main-content">Circling back to GitHub Copilot, there are beliefs held by certain people about whether it can be used for something called vibe coding, where someone is purposely coding based entirely off of "vibes", and is letting the AI do all the work. Vibe coding can also be counterproductive and even dangerous, as many people who vibe code either do not check or understand the code that the AI is producing, and can cause things like serious bugs and security issues. A good amount of people who hold these anti-AI sentiments are concerned about whether vibe coding will become the norm and traditional software engineering a thing of the past.</p>
+
+            <p class="main-content">There are even concerns about students in computing fields depending on GitHub Copilot in order to complete their coding assignments, which will ultimately end in their learning being either hindered or completely halted; this could affect their future as they won't be able to code on their own and will ultimately depend on an AI tool like GitHub Copilot in order to write code. This could potentially be an issue as AI tools are not capable of producing perfect code and can result in the student (or developer) not being able to debug, edit, or fix their own code.</p>
+
+            <p class="main-content">On the other hand, student developers can actually use something like GitHub Copilot in a way that actually helps them with their learning and their coding skills. Some students might try to use their own skills to try to develop something and use AI to help them when they get stuck, for example. Another way they can use it responsibly is by asking it to explain how the code works using either regular language in the sidebar chat or through comments in the code, as well as why it was inputted (and why it was inputted at a certain location in the code).</p>
+
+            <p class="main-content">The reality is that, like many other controversies and debates in so many other fields, both the pro-AI and anti-AI groups can be right at the same time, and that it can be both a good thing and/or a bad thing depending on who is using it or how it is being used. At the end of the day, the app was created with the intention of being something that developers can use to make them more efficient when they are coding, and how it is used will determine whether the developer will benefit from it as well as what kind of mindset they have towards AI.</p>
         <footer>
-            <p>This website is a class project, and <a href="https://ksuweb.github.io/IT3203/">this is the link to the class website</a>.</p>
+            <p>This website is a class project, and <a href="https://ksuweb.github.io/IT3203/" target="_blank">this is the link to the class website</a>.</p>
         </footer>
         </body>
     </html>

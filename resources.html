@@ -2,48 +2,81 @@
     <html lang="en">
         <head>
             <meta charset="UTF-8">
-            <title>Resources</title>
-            <!-- Link to the CSS file and icons -->
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Resources about GitHub Copilot</title>
+            <!-- Links to the CSS file, icons, and font -->
             <link rel="stylesheet" href="style.css">
             <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+            <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=jet-brains-mono@400&display=swap">
+            <script src="script.js" defer></script>
         </head>
     <body>
         <!-- Navigation Bar -->
         <div id="navbar"></div>
-        <script>
-            fetch('navbar.html')
-                .then(response => response.text())
-                .then(data => document.getElementById('navbar').innerHTML = data);
-        </script>
         <!-- End of Navigation Bar -->
 
         <!-- Table for Resources -->
-        <table class="main-content">
-            <caption>Resources & References</caption>
-            <thead>
-                <tr>
-                    <th>Resource</th>
-                    <th>Description</th>
-                </tr>
-            </thead>
-            <tbody>
+        <p class="resources-table-hint">Swipe or scroll horizontally to read the full table.</p>
+        <div class="resources-table-scroll" role="region" aria-label="Scrollable resource table" tabindex="0">
+            <table class="main-content">
+                <caption>Resource Table</caption>
+                <thead>
+                    <tr>
+                        <th>Resource Link</th>
+                        <th>Description/Summary of Resource</th>
+                    </tr>
+                </thead>
+                <tbody>
                 <tr>
                     <td><a href="https://docs.github.com/en/copilot/get-started/about-github-copilot" target="_blank">GitHub Docs - Copilot Overview</a></td>
-                    <td>The official GitHub Copilot documentation on GitHub Docs</td>
+                    <td>The official GitHub Copilot documentation on GitHub Docs.</td>
                 </tr>
                 <tr>
                     <td><a href="https://github.com/orgs/community/discussions/162634" target="_blank">GitHub Community discussion #162634</a></td>
-                    <td>A 2025 discussion on GitHub about just how unreliable Copilot can be</td>
+                    <td>A 2025 discussion on GitHub about just how unreliable Copilot can be.</td>
                 </tr>
                 <tr>
                     <td><a href="https://cdn.ca9.uscourts.gov/datastore/opinions/2026/09/16/24-7700.pdf" target="_blank">Doe v. GitHub, Inc</a> and <a href="https://web.archive.org/web/20221103204107/https://githubcopilotlitigation.com/pdf/1-0-github_complaint.pdf" target="_blank">GitHub Copilot litigation</a></td>
-                    <td>Both of these legal cases deal with concerns about whether the data GitHub Copilot is trained on is fair use or copyright infringement</td>
+                    <td>Both of these legal cases deal with concerns about whether the data GitHub Copilot is trained on is fair use or copyright infringement.</td>
                 </tr>
-            </tbody>
-        </table>
+                <tr>
+                    <td><a href="https://www.intelligent.com/nearly-1-in-3-college-students-have-used-chatgpt-on-written-assignments/" target="_blank">Article from Intelligent about AI use in college</a></td>
+                    <td>Delves into the fact that ChatGPT is being used by many college students for written assignments, and AI use in education is becoming more prevalent by the day. This is the resource used for the tables in the <a href="controversies.html">controversies</a> section of this site.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.sciencedaily.com/releases/2023/05/230512144730.htm" target="_blank">Article from ScienceDaily about AI and cheating</a></td>
+                    <td>Explains how many students are open-minded about using AI in education and academic settings, but they are not sure where exactly the line is drawn between ethical AI use and academic dishonesty.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://mds.marshall.edu/cgi/viewcontent.cgi?article=1000&context=eft_faculty" target="_blank">A study conducted by Marshall University about cheating in the digital age</a></td>
+                    <td>Examines whether students in online courses are more likely to cheat in comparison to students taking in-person courses.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.insidehighered.com/digital-learning/article/2017/05/10/online-exam-proctoring-catches-cheaters-raises-concerns" target="_blank">Article from Inside Higher Ed about online exams</a></td>
+                    <td>Describes how online exam proctoring can be controversial, as it reduces academic dishonesty at the cost of the privacy of the students or the examinees.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://arstechnica.com/ai/2025/03/is-vibe-coding-with-ai-gnarly-or-reckless-maybe-some-of-both/" target="_blank">Article from Ars Technica about vibe coding</a></td>
+                    <td>This article is a brief overview on vibe coding, and goes over things such as who it appeals to, the definition of vibe coding versus using it as a tool, and whether it will take over or completely change the jobs of developers and programmers in the future.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.theregister.com/software/2026/01/26/vibe-coding-may-be-hazardous-to-open-source/4351456" target="_blank">Article from The Register about how vibe coding and open-source projects</a></td>
+                    <td>Vibe coding is starting to become harmful to open-source projects and the open-source community; documentations, such as those for frameworks such as <a href="https://tailwindcss.com/" target="_blank">Tailwind CSS</a>, and platforms for developers, such as those like <a href="https://stackoverflow.com/questions" target="_blank">Stack Overflow</a>, have seen a reduction in traffic due to developers no longer needing to engage with the open-source community, which results in less returns and product exposure for open-source software.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://arstechnica.com/ai/2026/01/hobby-github-repo-shows-linus-torvalds-vibe-codes-sometimes/" target="_blank">Article #1 from Ars Technica</a><br>and<br><a href="https://www.zdnet.com/article/linus-torvalds-vibe-coding-ai/" target="_blank">Article #2 from ZDNET</a> about Linus Torvalds trying out vibe coding</td>
+                    <td>Linus Torvalds is the creator of the <a href="https://en.wikipedia.org/wiki/Linux_kernel" target="_blank">Linux kernel</a>, as well as <a href="https://git-scm.com/" target="_blank">Git</a>. He has recently admitted that one of his latest hobby projects has a Python visualizer tool that was created with the help of <a href="https://antigravity.google/" target="_blank">Google Antigravity</a>, a program where AI agents can do many programming-related tasks, including writing and running code.</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.newyorker.com/culture/the-lede/the-humanism-driving-the-anti-ai-movement" target="_blank">Article #1 from The New Yorker</a> and <a href="https://restofworld.org/2026/techno-negative-thomas-dekeyser-fighting-ai/" target="_blank">Article #2 from Rest of World</a></td>
+                    <td>These two articles talk about the anti-AI movement, why some people oppose the use of AI so vehemently, and why it is important to these people that we stand up to Big Tech by rejecting their practices, their policies, and their beliefs that AI is the future.</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
         <!-- End of Resources Table -->
         <footer>
-            <p>This website is a class project, and <a href="https://ksuweb.github.io/IT3203/">this is the link to the class website</a>.</p>
+            <p>This website is a class project, and <a href="https://ksuweb.github.io/IT3203/" target="_blank">this is the link to the class website</a>.</p>
         </footer>
     </body>
     </html>

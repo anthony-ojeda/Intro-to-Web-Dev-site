@@ -2,25 +2,48 @@
     <html lang="en">
         <head>
             <meta charset="UTF-8">
-            <title>Overview</title>
-            <!-- Link to the CSS file and icons -->
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Overview of GitHub Copilot</title>
+            <!-- Links to the CSS file, icons, and font -->
             <link rel="stylesheet" href="style.css">
             <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+            <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=jet-brains-mono@400&display=swap">
+            <script src="script.js" defer></script>
         </head>
         <body>
+
             <!-- Navigation Bar -->
             <div id="navbar"></div>
-            <script>
-                fetch('navbar.html')
-                    .then(response => response.text())
-                    .then(data => document.getElementById('navbar').innerHTML = data);
-            </script>
             <!-- End of Navigation Bar -->
-                <h1 class="main-content">GitHub Copilot Overview</h1>
-                <p class="main-content">Copilot is originally known as an AI made by Microsoft, and is distinct from the AI development assistant known as GitHub Copilot. GitHub Copilot was created by both GitHub and OpenAI, and it is intended as a tool to help programmers develop their code quicker and with a lot more efficiency. There is, however, a lot of controversy surrounding its use, especially in certain environments such as academic ones.</p>
-            </div>
+
+            <main>
+                <h1 class="main-content">GitHub Copilot - Overview</h1>
+                <h2 class="main-content">What is GitHub Copilot?</h2>
+                <p class="special-content">To start off, there are two different AI assistants known as Copilot; Microsoft Copilot is originally known as a traditional AI chatbot made by Microsoft, and is distinct from the AI development assistant known as GitHub Copilot. Please keep that in mind as I write about GitHub Copilot, as I will not be talking about Microsoft's version.</p>
+                <div class="main-content image-caption-group">
+                    <img src="https://www.niu.edu/artificial-intelligence/_images/microsoft-copilot-1200x420px.jpg" alt="Microsoft Copilot logo">
+                    <p class="caption">Logo for Microsoft Copilot</p>
+                </div>
+                <div class="main-content image-caption-group">
+                    <img src="https://external-preview.redd.it/github-copilot-is-getting-worse-v0-R43kJiA4HczWEfcwJa_6P44XkMvFZzJxSkx6bWVD2w0.png?auto=webp&s=f1f2d1bccaa54c3e6c2db5600ae916d30a3f9ab0" alt="GitHub Copilot logo">
+                    <p class="caption">Logo for GitHub Copilot</p>
+                </div>
+                <p class="special-content">GitHub Copilot was created by both GitHub, which is actually owned by Microsoft and is a platform for developers to publish code repositories, and OpenAI, which is a large and very well-known AI company, and is best-known for their AI chatbot ChatGPT. It is intended as a tool to help programmers develop their code quicker and with a lot more efficiency. It does that in many ways, including but not limited to reading the code being typed and offering autocomplete suggestions, offering suggestions to generate, edit, or fix the developer's code, and being available in a chat window for the developer to ask it questions and give commands to. There is, however, <a href="controversies.html">a lot of controversy surrounding its use</a>, especially in certain environments such as academic ones.</p>
+                <div class="main-content image-caption-group">
+                    <img src="https://blog.github.com/wp-content/uploads/2025/03/VS-Code-editor-screenshot.png" alt="Screenshot of GitHub Copilot being used in popular code editor Visual Studio Code">
+                    <p class="caption">Screenshot of GitHub Copilot being used in popular code editor Visual Studio Code<br>(otherwise known as VS Code)</p>
+                </div>
+                <h2 class="main-content">What are some features that GitHub Copilot offers developers?</h2>
+                <ul class="lists">
+                    <li>Can help to complete code currently being typed by using autocomplete suggestions</li>
+                    <li>Can also offer to fix or edit code if it can be improved or if code is not formatted correctly</li>
+                    <li>Has the ability to chat with you in a side window inside your code editor or IDE</li>
+                    <li>Can be used on popular IDEs and code editors like Visual Studio Code and JetBrains IDEs</li>
+                    <li>Has the capability to write code in multiple different programming languages</li>
+                </ul>
+            </main>
         <footer>
-            <p>This website is a class project, and <a href="https://ksuweb.github.io/IT3203/">this is the link to the class website</a>.</p>
+            <p>This website is a class project, and <a href="https://ksuweb.github.io/IT3203/" target="_blank">this is the link to the class website</a>.</p>
         </footer>
         </body>
     </html>
