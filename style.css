@@ -607,7 +607,7 @@ footer {
 @media (max-width: 767px) {
     .resources-table-hint {
         display: block;
-        width: calc(100% - 1.5rem);
+        width: min(500px, calc(100% - 1.5rem));
         margin: 1.5rem auto -1.5rem;
         color: #bdbdbd;
         text-align: center;
