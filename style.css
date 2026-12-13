@@ -309,7 +309,7 @@ table.main-content th {
     background-color: #000000;
 }
 
-.resources-table-scroll {
+.table-scroll {
     width: min(500px, calc(100% - 1.5rem));
     margin: 2rem auto;
     overflow-x: auto;
@@ -317,19 +317,19 @@ table.main-content th {
     -webkit-overflow-scrolling: touch;
 }
 
-.resources-table-scroll table.main-content {
+.table-scroll table.main-content {
     width: 500px;
     min-width: 500px;
     margin: 0;
     table-layout: fixed;
 }
 
-.resources-table-scroll:focus-visible {
+.table-scroll:focus-visible {
     outline: 3px solid #93c5fd;
     outline-offset: 3px;
 }
 
-.resources-table-hint {
+.table-scroll-hint {
     display: none;
 }
 
@@ -598,9 +598,9 @@ footer {
     margin: 0.25rem 0;
 }
 
-/* Mobile resource tables styles */
+/* Mobile scrollable table styles */
 @media (max-width: 767px) {
-    .resources-table-hint {
+    .table-scroll-hint {
         display: block;
         width: calc(100% - 1.5rem);
         margin: 1.5rem auto -1.5rem;
@@ -608,7 +608,7 @@ footer {
         text-align: center;
     }
 
-    .resources-table-scroll td a {
+    .table-scroll td a {
         display: inline-block;
         min-height: 44px;
         margin: 0.15rem 0.2rem 0.15rem 0;
@@ -618,12 +618,12 @@ footer {
         border-radius: 6px;
     }
 
-    .resources-table-scroll td a:hover,
-    .resources-table-scroll td a:active {
+    .table-scroll td a:hover,
+    .table-scroll td a:active {
         background-color: #29313d;
     }
 
-    .resources-table-scroll td a:focus-visible {
+    .table-scroll td a:focus-visible {
         outline: 3px solid #93c5fd;
         outline-offset: 2px;
     }
